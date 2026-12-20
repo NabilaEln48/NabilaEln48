@@ -1,74 +1,90 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2d3748,100:1a1a2e&height=200&section=header&text=Nabila%20M.-ELN&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" />
-  
-  <h3>Backend Software Engineer • Python & FastAPI Specialist</h3>
 
-  <p>
-  <a href="https://www.linkedin.com/in/nabilaeln48/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.elntheinfinite.online/"><img src="https://img.shields.io/badge/PORTFOLIO-12100E?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://x.com"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:8a0303&height=190&section=header&text=Nabila%20M.%20—%20ELN&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" />
+
+### Java & Python Backend / Data Developer
+
+<p>
+  <a href="https://www.linkedin.com/in/nabilaeln48/"><img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.elntheinfinite.online/"><img src="https://img.shields.io/badge/Portfolio-8a0303?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-  <p>
-    <code>Python Specialist</code> <code>Backend Architecture</code> <code>Automation & AI</code>
-  </p>
+<p>
+  <code>Backend APIs</code>
+  <code>Data Pipelines</code>
+  <code>Automation</code>
+  <code>System Design</code>
+</p>
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-- 💻 **Profession:** Backend Software Engineer specializing in Python, FastAPI, and scalable automation systems.
-- ⚡ **Focus:** Designing reliable backend architectures, optimizing data pipelines, and improving system performance.
-- 🧩 **Core Interests:** Backend architecture, data ingestion, system automation, and maintainability.
-- 🚀 **Latest Work:** Architected async ingestion pipelines for tracking thousands of roles and built AI-assisted resume analysis modules.
+Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines, and automation systems with Java and Python — clean architecture, tested code, and documentation that explains the trade-offs, not just the features.
+
+- **Focus:** backend services, REST APIs, data ingestion and processing, automation
+- **Currently building:** a Java project series (junior to mid-level), a rebuilt transit fleet management system with a live map, and strong Python data projects
+- **Flagship:** **Elinsi** — an autonomous hiring engine I built solo; accepted into Invest Ottawa's IO Flex program
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 💻 Languages & Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/AsyncIO-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=scrimba&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+**Languages & Backend**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-8a0303?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Python-0d0d0d?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-8a0303?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-### ⚙️ Databases, Infrastructure & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-167EBA?style=for-the-badge&logo=wireshark&logoColor=white" />
-</p>
+**Data, Infrastructure & Tools**
 
-### 🎨 Design & Multimedia
-<p align="left">
-  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobe-photoshop&logoColor=black" />
-  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobe-illustrator&logoColor=black" />
-  <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobe-premiere-pro&logoColor=black" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-8a0303?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Kafka-0d0d0d?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+  <img src="https://img.shields.io/badge/Docker-8a0303?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0d0d0d?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Git-8a0303?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
 </p>
 
 ---
 
+## Featured Projects
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| **Elinsi** | Autonomous hiring engine — resume parsing, candidate ranking, openings aggregation, reports | Private repo |
+| **Transit Fleet Management System** | Rebuilt college project, upgraded: fleet tracking with a live map, routes, schedules, and maintenance | In progress |
+| **Java Project Series** | 10 projects, junior to mid-level: REST APIs, auth, caching, Kafka event-driven services, microservices | In progress |
+| **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | Queued |
+
+> Links will be added here as each project goes public.
+
+---
+
+## How I Build
+
+- Every project runs with one command and ships with tests and CI
+- READMEs explain the architecture, the trade-offs, and how to run it
+- Small, honest commits — progress you can actually follow
+
+---
+
+## Contact
+
+- **LinkedIn:** [linkedin.com/in/nabilaeln48](https://www.linkedin.com/in/nabilaeln48/)
+- **Portfolio:** [elntheinfinite.online](https://www.elntheinfinite.online/)
+- **GitHub:** [github.com/NabilaEln48](https://github.com/NabilaEln48)
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:2d3748&height=100&section=footer" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a0303,100:0d0d0d&height=90&section=footer" width="100%" />
+
 </div>
