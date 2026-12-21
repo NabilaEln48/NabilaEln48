@@ -61,11 +61,12 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 | Project | What it is | Status |
 | --- | --- | --- |
 | **Elinsi** | Autonomous hiring engine — resume parsing, candidate ranking, openings aggregation, reports | Private repo |
-| **Transit Fleet Management System** | Rebuilt college project, upgraded: fleet tracking with a live map, routes, schedules, and maintenance | In progress |
-| **Java Project Series** | 10 projects, junior to mid-level: REST APIs, auth, caching, Kafka event-driven services, microservices | In progress |
+| **[Transit Fleet Management](https://github.com/NabilaEln48/transit-fleet-management)** | Java 21 / Spring Boot: vehicles, routes, stops, drivers, schedules, maintenance, live map | Public |
+| **[TaskFlow Java API](https://github.com/NabilaEln48/taskflow-java-api)** | Java 21 / Spring Boot task API: projects, tasks, labels, comments, filtering and pagination | Public |
+| **[Expense Tracker API](https://github.com/NabilaEln48/expense-tracker-api)** | Java 21 / Spring Boot: accounts, categories, transactions, budgets and monthly reports | Public |
+| **[Library Management API](https://github.com/NabilaEln48/library-management-api)** | Java 21 / Spring Boot: books, members, loans, reservations and overdue fines | Public |
+| **Java Project Series** | More junior to mid-level Java projects in progress | In progress |
 | **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | Queued |
-
-> Links will be added here as each project goes public.
 
 ---
 
@@ -88,3 +89,4 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a0303,100:0d0d0d&height=90&section=footer" width="100%" />
 
 </div>
+
