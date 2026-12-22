@@ -65,6 +65,8 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 | **[TaskFlow Java API](https://github.com/NabilaEln48/taskflow-java-api)** | Java 21 / Spring Boot task API: projects, tasks, labels, comments, filtering and pagination | Public |
 | **[Expense Tracker API](https://github.com/NabilaEln48/expense-tracker-api)** | Java 21 / Spring Boot: accounts, categories, transactions, budgets and monthly reports | Public |
 | **[Library Management API](https://github.com/NabilaEln48/library-management-api)** | Java 21 / Spring Boot: books, members, loans, reservations and overdue fines | Public |
+| **[URL Shortener Java](https://github.com/NabilaEln48/url-shortener-java)** | Java 21 / Spring Boot: custom aliases, Base62 codes, expiry, click tracking and stats | Public |
+| **[Weather Aggregator API](https://github.com/NabilaEln48/weather-aggregator-api)** | Java 21 / Spring Boot: multi-source observations, consensus conditions, forecasts and alerts | Public |
 | **Java Project Series** | More junior to mid-level Java projects in progress | In progress |
 | **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | Queued |
 
@@ -89,4 +91,5 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a0303,100:0d0d0d&height=90&section=footer" width="100%" />
 
 </div>
+
 
