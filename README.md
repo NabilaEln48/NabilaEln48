@@ -69,6 +69,8 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 | **[Weather Aggregator API](https://github.com/NabilaEln48/weather-aggregator-api)** | Java 21 / Spring Boot: multi-source observations, consensus conditions, forecasts and alerts | Public |
 | **[Java Cloud Platform Services](https://github.com/NabilaEln48/java-cloud-platform-services)** | Java 21 / Spring Boot cloud control plane: tenants, plan quotas, deployments, usage metering and cost estimation | Public |
 | **[Java Event-Driven Data Platform](https://github.com/NabilaEln48/java-event-driven-data-platform)** | Java 21 / Spring Boot: schema registry, validated event ingestion, subscriptions, retries and dead letter queue | Public |
+| **[Payment Processing Service](https://github.com/NabilaEln48/payment-processing-service)** | Java 21 / Spring Boot: authorize/capture/refund lifecycle, idempotency, double-entry ledger, disputes, payouts and webhooks | Public |
+| **[Real-Time Chat Backend](https://github.com/NabilaEln48/real-time-chat-backend)** | Java 21 / Spring Boot: rooms, memberships and roles, messages, reactions, presence, typing and SSE event streaming | Public |
 | **Java Project Series** | More junior to mid-level Java projects in progress | In progress |
 | **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | Queued |
 
@@ -93,6 +95,7 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a0303,100:0d0d0d&height=90&section=footer" width="100%" />
 
 </div>
+
 
 
 
