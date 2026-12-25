@@ -71,8 +71,10 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 | **[Java Event-Driven Data Platform](https://github.com/NabilaEln48/java-event-driven-data-platform)** | Java 21 / Spring Boot: schema registry, validated event ingestion, subscriptions, retries and dead letter queue | Public |
 | **[Payment Processing Service](https://github.com/NabilaEln48/payment-processing-service)** | Java 21 / Spring Boot: authorize/capture/refund lifecycle, idempotency, double-entry ledger, disputes, payouts and webhooks | Public |
 | **[Real-Time Chat Backend](https://github.com/NabilaEln48/real-time-chat-backend)** | Java 21 / Spring Boot: rooms, memberships and roles, messages, reactions, presence, typing and SSE event streaming | Public |
-| **Java Project Series** | More junior to mid-level Java projects in progress | In progress |
-| **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | Queued |
+| **[Job Scheduler Service](https://github.com/NabilaEln48/job-scheduler-service)** | Java 21 / Spring Boot: cron parser, worker claiming with leases, dependencies, retry backoff and dead letter queue | Public |
+| **[Real-Time Job Market Pipeline](https://github.com/NabilaEln48/realtime-job-market-pipeline)** | Python / FastAPI: multi-source ingestion, normalization, dedupe, skill/salary analytics and saved-search alerts | Public |
+| **Java Project Series** | Junior to mid-level Java series complete: transit, task, expense, library, URL shortener, weather, cloud, events, payments, chat, scheduler | Complete |
+| **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | In progress |
 
 ---
 
@@ -95,6 +97,7 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a0303,100:0d0d0d&height=90&section=footer" width="100%" />
 
 </div>
+
 
 
 
