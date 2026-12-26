@@ -73,6 +73,8 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 | **[Real-Time Chat Backend](https://github.com/NabilaEln48/real-time-chat-backend)** | Java 21 / Spring Boot: rooms, memberships and roles, messages, reactions, presence, typing and SSE event streaming | Public |
 | **[Job Scheduler Service](https://github.com/NabilaEln48/job-scheduler-service)** | Java 21 / Spring Boot: cron parser, worker claiming with leases, dependencies, retry backoff and dead letter queue | Public |
 | **[Real-Time Job Market Pipeline](https://github.com/NabilaEln48/realtime-job-market-pipeline)** | Python / FastAPI: multi-source ingestion, normalization, dedupe, skill/salary analytics and saved-search alerts | Public |
+| **[Analytics Platform (Airflow + dbt)](https://github.com/NabilaEln48/analytics-platform-airflow-dbt)** | Python / FastAPI ELT platform: batch ingestion with lineage, dbt staging/intermediate/marts models, Airflow DAGs, data quality checks, revenue/funnel/cohort analytics | Public |
+| **[Hybrid RAG Search (pgvector)](https://github.com/NabilaEln48/hybrid-rag-pgvector)** | Python / FastAPI: BM25 + vector cosine search fused with Reciprocal Rank Fusion, pgvector HNSW schema, chunking, cited context, Recall/MRR evaluation | Public |
 | **Java Project Series** | Junior to mid-level Java series complete: transit, task, expense, library, URL shortener, weather, cloud, events, payments, chat, scheduler | Complete |
 | **Python Data Projects** | Data pipelines, ETL, and analytics services with tested, documented code | In progress |
 
@@ -97,6 +99,7 @@ Backend and data developer based in Ottawa, Canada. I build APIs, data pipelines
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8a0303,100:0d0d0d&height=90&section=footer" width="100%" />
 
 </div>
+
 
 
 
